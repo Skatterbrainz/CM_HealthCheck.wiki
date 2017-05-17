@@ -2,7 +2,7 @@
 
 ## What is it?
 
-This set of files was derived from the work of Rafael Perez.  He did the lion share of the work. I came along, lured it to an unmarked white van with a picture of Chris Hansen holding puppies on one side and "free ice cream" on the other.  Once inside, I duct-taped it with some code to work with SCCM current branch, and Microsoft Word 2016 on Windows 10.  Since then I've continued to tweak it just a little when needed.
+This set of files was derived from the work of Rafael Perez ([https://www.rflsystems.co.uk](https://www.rflsystems.co.uk)).  Read the full story ([https://www.rflsystems.co.uk/software/healthcheck-toolkit/]here). He did the lion share of the work. I came along, lured it to an unmarked white van with a picture of Chris Hansen holding puppies on one side and "free ice cream" on the other.  Once inside, I duct-taped it with some code to work with SCCM current branch, and Microsoft Word 2016 on Windows 10.  Since then I've continued to tweak it just a little when needed.
 
 ## Does Rafael know?
 
