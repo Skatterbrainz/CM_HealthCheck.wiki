@@ -16,7 +16,9 @@ The process works the same as when Rafael wrote the original:
 
 You'll need the full set of files, except for the stupid Get-AD-Inventory.ps1 script, which was written while drinking too much wine.  Very bad.  I left it as an example of what not to do.
 
-I like how Rafael structured the process into code.  Most environments I've tested this in, which includes everything from SCCM 2012 to 1703, on Windows Server 2008 R2 to 2016, to SQL Server 2012 to 2016, and Windows 8.1 to 10 on the client, as well as Office 2010, 2013, and 2016, I've found that the collection process works best ON the SCCM host server.  Whether that's a CAS or a standalone Primary, it works very well for me. I've also run this across a CAS environment which covered three (3) separate AD Forests with transitive and one-way trusts.  The export process requires Microsoft Word, which is (hopefully) not installed on an SCCM site server, so that part works best on a desktop or laptop.
+I like how Rafael structured the process into code.  Most environments I've tested this in, which includes everything from SCCM 2012 to 1703, on Windows Server 2008 R2 to 2016, to SQL Server 2012 to 2016, and Windows 8.1 to 10 on the client, as well as Office 2010, 2013, and 2016, I've found that the collection process works best ON the SCCM host server.  
+
+Whether that's a CAS or a standalone Primary, this model works very well. I've run this across a CAS environment which covered three (3) separate AD Forests with transitive and one-way trusts.  The export process requires Microsoft Word, which is (hopefully) not installed on an SCCM site server, so that part works best on a desktop or laptop.
 
 Enough blabbering.  Please kick the tires and provide feedback?  If you like, I would prefer if you submit bugs, and enhancement requests as "issues" from within this repository.  That way I can track progress and you can get updates.
 
