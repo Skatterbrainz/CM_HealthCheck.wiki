@@ -13,6 +13,7 @@ This script is part 1 of a 2-part process for generating an audit report of a Sy
 * Requires PowerShell version 3 or later
 * Works best when executed ON the SCCM Primary or CAS for a given hierarchy
 * Has been tested on SCCM 2012 SP1, 2012 R2, 1511, 1602, 1606, 1610, 1702 and 1704
+* The purpose of the -NoHotFix parameter is to bypass the auditing of installed hotfixes, which tends to be the most time-consuming portion of the collection process.  I DO NOT recommend using this on the first-pass of collecting data.  This is intended for a second-pass, when performing a comparison of the current state with a previous state.  In most cases this is after remediation work has been completed following a prior audit report.
 
 ## Syntax Examples
 
