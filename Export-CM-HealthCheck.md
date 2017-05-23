@@ -1,4 +1,13 @@
-### Change Log
+# Overview
+
+# Syntax Examples
+
+* Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com
+* Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com -Overwrite -Verbose
+* Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com -NoHotFix -Verbose
+* $SiteServers | Get-CM-Inventory.ps1
+
+# Change Log
 
 Version 0.1 - Raphael Perez - 24/10/2013 
 * Initial Script
