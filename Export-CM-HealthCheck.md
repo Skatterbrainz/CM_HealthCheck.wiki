@@ -1,8 +1,8 @@
 # Overview
 
-This script is part 1 of a 2-part process for generating an audit report of a System Center Configuration Manager site environment.  Export-CM-HealthCheck.ps1 is part 2.  This script gathers data and creates a folder below the location where this script is executed from.  The sub-folder tree will be in the format of "YYYY-MM-DD\server.domain.suffix".  Another folder named "_Logs" will be created just below the execution path as well, and contains a copy of verbose output for diagnostics and troubleshooting.
+This script is part 2 of a 2-part process for generating an audit report of a System Center Configuration Manager site environment.  Get-CM-Inventory.ps1 is part 1.  This script consumes the data exported from using Get-CM-Inventory.ps1 and creates a Microsoft Word document (report).
 
-* Extract Get-CM-Inventory.ps1, messages.xml and cmhealthcheck.xml into a folder.
+* Extract Export-CM-HealthCheck.ps1, messages.xml and cmhealthcheck.xml into a folder.
 * Open a PowerShell console using "Run as administrator"
 * Run the script (examples shown below)
 * This script is based on the awesome work of Rafael Perez (rflsystems.co.uk)
@@ -11,15 +11,14 @@ This script is part 1 of a 2-part process for generating an audit report of a Sy
 
 * Must be executed using an account which has FULL ADMINISTRATOR permissions to the SCCM hierarchy, the Windows Server host, and the SQL Server instance which supports the SCCM hierarchy.
 * Requires PowerShell version 3 or later
-* Works best when executed ON the SCCM Primary or CAS for a given hierarchy
-* Has been tested on SCCM 2012 SP1, 2012 R2, 1511, 1602, 1606, 1610, 1702 and 1704
+* Works best when executed ON a Windows client running Windows 10 and Office 2013 or later
+* Has been tested on Windows 7, 8.1 and 10 with Office 2013 and 2016 ProPlus and Office 365/2016
 
 # Syntax Examples
 
-* Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com
-* Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com -Overwrite -Verbose
-* Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com -NoHotFix -Verbose
-* $SiteServers | Get-CM-Inventory.ps1
+* Export-CM-HealthCheck.ps1 -ReportFolder ".\2017-05-23\cm01.contoso.com" -Detailed -CustomerName "Contoso" -AuthorName "Ben Franklin"
+* Export-CM-HealthCheck.ps1 -ReportFolder ".\2017-05-23\cm01.contoso.com"
+* Export-CM-HealthCheck.ps1 -ReportFolder ".\2017-04-03\abc1.fubar.com" -CustomerName "Fubar" -AuthorName "Sam Jackson" -CoverPage "Slice (Light)" -HealthcheckFilename "cmhealthcheck.xml" -HealthCheckDebug:$True -Overwrite
 
 # Change Log
 
