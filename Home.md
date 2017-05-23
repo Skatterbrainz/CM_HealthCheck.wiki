@@ -20,6 +20,10 @@ I like how Rafael structured the process into code.  Most environments I've test
 
 Enough blabbering.  Please kick the tires and provide feedback?  If you like, I would prefer if you submit bugs, and enhancement requests as "issues" from within this repository.  That way I can track progress and you can get updates.
 
-## Downloads
+# Downloads
 
 Simply use the Download as ZIP option from the Code section.  Extract the files and try it out.  If you like it, be sure to thank Rafael too, since he gave birth to this and made it possible.
+
+# Enhancements / Bug Reports
+
+Use the "Issues" section (linked above) to submit a feature request or to report a bug.  If you want to keep up on future updates, click the option to "watch" this repository, which will send you an email when changes are uploaded.  If you want to make some changes yourself, feel free to "fork" this repo and get started.  If your changes are helpful to others and are tested successfully they will be merged into the master build.
