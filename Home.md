@@ -26,4 +26,8 @@ Simply use the Download as ZIP option from the Code section.  Extract the files 
 
 # Enhancements / Bug Reports
 
-Use the "Issues" section (linked above) to submit a feature request or to report a bug.  If you want to keep up on future updates, click the option to "watch" this repository, which will send you an email when changes are uploaded.  If you want to make some changes yourself, feel free to "fork" this repo and get started.  If your changes are helpful to others and are tested successfully they will be merged into the master build.
+Use the "Issues" section (linked above) to submit a feature request or to report a bug.  
+
+If you want to keep up on future updates, click the option to "watch" this repository, which will send you an email when changes are uploaded.  
+
+If you want to make some changes yourself, feel free to "fork" this repo and get started.  If your changes are helpful to others and are tested successfully they will be merged into the master build.
