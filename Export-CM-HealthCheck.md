@@ -1,5 +1,16 @@
 # Overview
 
+* Extract Get-CM-Inventory.ps1, messages.xml and cmhealthcheck.xml into a folder.
+* Open a PowerShell console using "Run as administrator"
+* Run the script (examples shown below)
+
+## Notes / Requirements
+
+* Must be executed using an account which has FULL ADMINISTRATOR permissions to the SCCM hierarchy, the Windows Server host, and the SQL Server instance which supports the SCCM hierarchy.
+* Requires PowerShell version 3 or later
+* Works best when executed ON the SCCM Primary or CAS for a given hierarchy
+* Has been tested on SCCM 2012 SP1, 2012 R2, 1511, 1602, 1606, 1610, 1702 and 1704
+
 # Syntax Examples
 
 * Get-CM-Inventory.ps1 -SmsProvider cm01.contoso.com
