@@ -9,8 +9,9 @@ This set of files was derived from the work of Rafael Perez ([https://www.rflsys
 The process works the same as when Rafael wrote the original:
 
 * Run the Get-CM-Inventory.ps1 script on (or against) the SCCM site server.
-* Copy the output folder (date-stamp\servername) to a machine which has MS Word.
-* Run the Export-CM-HealthCheck.ps1 script against the copied data folder.
+* Run the Export-CM-HealthCheck.ps1 script on a computer with Microsoft Word installed.
+
+This is heavily summarized of course, so please read the other two (2) Wiki pages for details about using each of the scripts.
 
 ## What Else?
 
