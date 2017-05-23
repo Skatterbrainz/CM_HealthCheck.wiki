@@ -1,5 +1,7 @@
 # Overview
 
+This script is part 1 of a 2-part process for generating an audit report of a System Center Configuration Manager site environment.  Export-CM-HealthCheck.ps1 is part 2.  This script gathers data and creates a folder below the location where this script is executed from.  The sub-folder tree will be in the format of "YYYY-MM-DD\server.domain.suffix".  Another folder named "_Logs" will be created just below the execution path as well, and contains a copy of verbose output for diagnostics and troubleshooting.
+
 * Extract Get-CM-Inventory.ps1, messages.xml and cmhealthcheck.xml into a folder.
 * Open a PowerShell console using "Run as administrator"
 * Run the script (examples shown below)
