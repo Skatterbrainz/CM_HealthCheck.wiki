@@ -3,6 +3,7 @@
 * Extract Get-CM-Inventory.ps1, messages.xml and cmhealthcheck.xml into a folder.
 * Open a PowerShell console using "Run as administrator"
 * Run the script (examples shown below)
+* This script is based on the awesome work of Rafael Perez (rflsystems.co.uk)
 
 ## Notes / Requirements
 
